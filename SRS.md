@@ -3,11 +3,28 @@ The Veterinary Appointment Booking System (VABS) is a web-based application that
 
 # Functional Requirements
 1. The system shall allow online appointment booking for pet owners enabling them to search for available appointments Like date, time, veterinarian, and pet.
-2. The system shall enable clinic staff to manage  Like creation, editing, searching, cancellation, and marking appointments as completed
+2. The system shall enable clinic staff to manage  Like creation, editing, searching, cancellation, and marking of appointments as completed
 3. The system shall manage pet and owner profiles (medical history, contact details).
 4. The system shall be accessible through a web browser on various devices (desktop, laptop, tablet, smartphone)
 
 # Quality Attributes
-1. The system Should be User-Friendly Interface Both clinic staff and pet owners, they should find the system clear, straightforward, and easy to learn and use.
-2. The system should be responsive for users.
+1. The system Should be a User-Friendly Interface Both clinic staff and pet owners, should find the system clear, straightforward, and easy to learn and use.
+2. The system should be responsive to users.
 3. The system shall be designed to achieve high uptime, ensuring smooth appointment booking for pet owners and facilitating efficient clinic operation management by staff.
+
+# Constraints
+1. Develop and maintain the system within a reasonable cost that fits the veterinary clinic's budget.
+2. Keep all pet medical records and owner information safe and secure within the system.
+3. The system should be reliable for smooth booking and clinic operations.
+4. Make scheduling appointments online a breeze for pet owners, even those not great with technology.
+
+# Actors / Roles
+1. Clinic Staff: Manage appointments & pet profiles, and generate reports.
+2. Pet Owner: Book & manage appointments, create an account.
+
+# Assumptions 
+1. The target audience includes potential clients interested in booking appointments for their pets.
+2. Users are familiar with basic web browsing and form submission.
+
+
+
