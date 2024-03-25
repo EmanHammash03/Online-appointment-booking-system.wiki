@@ -1,0 +1,2 @@
+# Introduction
+The Veterinary Appointment Booking System (VABS) is a web-based application that will enable pet owners to schedule appointments online for their pets with the veterinary clinic. Clinic staff will also be able to utilize the system to manage appointments, view pet and owner information, and track appointment history.
