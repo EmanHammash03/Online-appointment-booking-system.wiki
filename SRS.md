@@ -9,3 +9,5 @@ The Veterinary Appointment Booking System (VABS) is a web-based application that
 
 # Quality Attributes
 1. The system Should be User-Friendly Interface Both clinic staff and pet owners, they should find the system clear, straightforward, and easy to learn and use.
+2. The system should be responsive for users.
+3. The system shall be designed to achieve high uptime, ensuring smooth appointment booking for pet owners and facilitating efficient clinic operation management by staff.
