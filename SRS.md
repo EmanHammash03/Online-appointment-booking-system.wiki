@@ -4,7 +4,7 @@
 ### 4. [Constraints](#Constraints)
 ### 5. [Actors / Roles](#actors--roles)
 ### 6. [Assumptions](#Assumptions)
-### 6. [Use Case](#Use-Case)
+### 7. [Use Case](#Use-Case)
 
 
 
