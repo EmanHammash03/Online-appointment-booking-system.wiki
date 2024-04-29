@@ -6,3 +6,17 @@
 5.User Interface
 6.Dependencies
 
+## 1.Introduction
+This Software Design Document (SDD) outlines the design specifications for the Veterinary Appointment Booking System (VABS). VABS is a web-based application designed to streamline appointment scheduling and management for a veterinary clinic. The system caters to two primary user roles: clinic staff and pet owners.
+
+### 1.1 Purpose
+* Clearly define VABS functionalities (online booking, pet profiles, etc.)
+* Establish a foundation for development, testing, and maintenance. 
+
+### 1.2 Scope
+* Online appointment booking for pet owners.
+* Secure user access for clinic staff and pet owners (optional account).
+* Pet and owner profile management.
+* Appointment notifications and reminders.
+
+## 2.System Architecture
