@@ -20,3 +20,9 @@ This Software Design Document (SDD) outlines the design specifications for the V
 * Appointment notifications and reminders.
 
 ## 2.System Architecture
+
+# 5. User Interface
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Home.png)
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Detail%20Doctors.png)
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Home-1.png)
+
