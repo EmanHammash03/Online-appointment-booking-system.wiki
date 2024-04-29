@@ -1,10 +1,10 @@
 ## Table of Context 
-1.Introduction
-2.System Architecture
-3.Design Patterns and Principles
-4.Data Design 
-5.User Interface
-6.Dependencies
+1. [Introduction](#1.Introduction)
+2. [System Architecture](#2.SystemArchitecture)
+3. Design Patterns and Principles
+4. Data Design 
+5. User Interface
+6. Dependencies
 
 ## 1.Introduction
 This Software Design Document (SDD) outlines the design specifications for the Veterinary Appointment Booking System (VABS). VABS is a web-based application designed to streamline appointment scheduling and management for a veterinary clinic. The system caters to two primary user roles: clinic staff and pet owners.
