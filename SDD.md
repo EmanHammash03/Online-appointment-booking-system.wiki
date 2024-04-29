@@ -19,10 +19,14 @@ This Software Design Document (SDD) outlines the design specifications for the V
 * Pet and owner profile management.
 * Appointment notifications and reminders.
 
-## 2.System Architecture
+## 2. System Architecture
+## 3. Design Patterns and Principles
+## 4. Data Design 
 
-# 5. User Interface
+## 5. User Interface
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Home.png)
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Detail%20Doctors.png)
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Home-1.png)
+
+## 6. Dependencies
 
