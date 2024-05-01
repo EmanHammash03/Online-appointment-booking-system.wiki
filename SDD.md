@@ -24,8 +24,18 @@ This Software Design Document (SDD) outlines the design specifications for the V
 ## 4. Data Design 
 
 ## 5. User Interface
+### 5.1 Wireframe
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Home1.png)
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Detail%20Doctors1.png)
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/verification%20page1.png)
+### 5.2 Mockup
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Home.png)
-![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Detail%20Doctors.png) ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Home-1.png)
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Detail%20Doctors.png)
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Home-1.png)
+
+### 5.3 Prototype link
+[Figma link](https://www.figma.com/proto/MkLWlCdiu5FwmHQKbJDKjs/VBS?type=design&node-id=1-175&t=eLsMM6VylDZzxQeo-1&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A175&mode=design)
+
 
 ## 6. Dependencies
 
