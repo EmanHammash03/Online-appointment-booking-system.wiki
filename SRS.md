@@ -1,11 +1,12 @@
-## 1. [Introduction](#introduction)
-# 2. [Actors / Roles](#actors--roles) 
-# 3. [Use Case](#Use-Case)
-# 4. [Functional Requirements](#Functional-Requirements)
-# 5. [Constraints](#Constraints)
-# 6. [Assumptions](#Assumptions)
-# 7. [Quality Attributes](#Quality-Attributes)
-# 8. [Context Diagram](#Context-Diagram)
+## Context 
+1. [Introduction](#introduction)
+2. [Actors / Roles](#actors--roles) 
+3. [Use Case](#Use-Case)
+4. [Functional Requirements](#Functional-Requirements)
+5. [Constraints](#Constraints)
+6. [Assumptions](#Assumptions)
+7. [Quality Attributes](#Quality-Attributes)
+8. [Context Diagram](#Context-Diagram)
 
 
 
