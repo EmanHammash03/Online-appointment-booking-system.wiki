@@ -20,6 +20,13 @@ This Software Design Document (SDD) outlines the design specifications for the V
 * Appointment notifications and reminders.
 
 ## 2. System Architecture
+* Presentation Layer: Web interface for clinic staff and pet owners.
+* Application Layer: Handles appointment management, user authentication, profile management, and notifications.
+* Data Layer: Stores appointment, user, and pet information.
+* Security Layer: Ensures data security and user authentication.
+* Integration Layer (Optional): Integrates with payment gateways and third-party APIs.
+* Infrastructure Layer: Hosts web and database servers, with backup systems in place.
+
 ## 3. Design Patterns and Principles
 ## 4. Data Design 
 
