@@ -13,6 +13,10 @@
 # Introduction
 The Veterinary Appointment Booking System (VABS) is a web-based application that will enable pet owners to schedule appointments online for their pets with the veterinary clinic. Clinic staff will also be able to utilize the system to manage appointments, view pet and owner information, and track appointment history.
 
+# Actors / Roles
+1. Clinic Staff: Manage appointments, pet profiles and generate reports.
+2. Pet Owner: Book and manage appointments, also create  accounts.
+
 # Functional Requirements
 1. The system shall allow online appointment booking for pet owners enabling them to search for available appointments Like date, time, veterinarian, and pet.
 2. The system shall enable clinic staff to manage  Like creation, editing, searching, cancellation, and marking of appointments as completed
@@ -30,9 +34,6 @@ The Veterinary Appointment Booking System (VABS) is a web-based application that
 3. The system should be reliable for smooth booking and clinic operations.
 4. Make scheduling appointments online a breeze for pet owners, even those not great with technology.
 
-# Actors / Roles
-1. Clinic Staff: Manage appointments, pet profiles and generate reports.
-2. Pet Owner: Book and manage appointments, also create  accounts.
 
 # Assumptions 
 1. The target audience includes potential clients interested in booking appointments for their pets.
