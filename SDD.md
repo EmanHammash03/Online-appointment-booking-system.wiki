@@ -26,9 +26,10 @@ This Software Design Document (SDD) outlines the design specifications for the V
 * Security Layer: Ensures data security and user authentication.
 * Integration Layer (Optional): Integrates with payment gateways and third-party APIs.
 * Infrastructure Layer: Hosts web and database servers, with backup systems in place.
+### 2.1 Architecture
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/ar.png)
 
-### Sequence diagram
+### 2.2 Sequence diagram
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/seq.png)
 
 ## 3. Design Patterns and Principles
