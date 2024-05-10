@@ -2,11 +2,11 @@
 1. [Introduction](#introduction)
 2. [Actors / Roles](#actors--roles) 
 3. [Use Case](#Use-Case)
-4. [Functional Requirements](#Functional-Requirements)
-5. [Constraints](#Constraints)
-6. [Assumptions](#Assumptions)
-7. [Quality Attributes](#Quality-Attributes)
-8. [Context Diagram](#Context-Diagram)
+4. [Context Diagram](#Context-Diagram)
+5. [Functional Requirements](#Functional-Requirements)
+6. [Quality Attributes](#Quality-Attributes)
+7. [Constraints](#Constraints)
+8. [Assumptions](#Assumptions)
 
 
 
@@ -16,6 +16,12 @@ The Veterinary Appointment Booking System (VABS) is a web-based application that
 # Actors / Roles
 1. Clinic Staff: Manage appointments, pet profiles and generate reports.
 2. Pet Owner: Book and manage appointments, also create  accounts.
+# Use Case
+
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-03-31%20at%209.50.49%20PM.jpeg)
+
+# Context Diagram 
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Blank%20document123.jpeg)
 
 # Functional Requirements
 1. The system shall allow online appointment booking for pet owners enabling them to search for available appointments Like date, time, veterinarian, and pet.
@@ -40,9 +46,3 @@ The Veterinary Appointment Booking System (VABS) is a web-based application that
 2. Users are familiar with basic web browsing and form submission.
 
 
-# Use Case
-
-![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-03-31%20at%209.50.49%20PM.jpeg)
-
-# Context Diagram 
-![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Blank%20document123.jpeg)
