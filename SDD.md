@@ -27,6 +27,8 @@ This Software Design Document (SDD) outlines the design specifications for the V
 * Integration Layer (Optional): Integrates with payment gateways and third-party APIs.
 * Infrastructure Layer: Hosts web and database servers, with backup systems in place.
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/TPBFYjj03CRlVeff2htb3PQmJLkMXMqnf7ye9GUj8pj37Dd8cYxJik--6PFO8j7uv94-IJ-axtuGO0d7jdYtmzeJkf9nG18Gtz4JH6Jt_iatUrct0IVHnxvlVNMZUM14caIVGK1dVsFRTYzJUeDLO2zHIqfFXqdmI88DMqEYqjGCWt2e931gsQS8L1GzL0Teq2r-eY1x0eu9llCaHoHnwwu.png)
+### Sequence diagram
+![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/seq.png)
 
 ## 3. Design Patterns and Principles
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/SoWkIImgAStDuShCAqajIajCJbLmpClCJSnHgEPI009jXTp4xDJW_DAy50rDAuMo_CmKhbekhkISnE9Y1PVyT6AKEIUMu5M6ORTROd99Vb4bN5DoKMfYIIf43gGFma9n1z5Q46uYNWiqH6ngzFH0TY7pGGPneRWQhWpAHvM5Qy8kgwjROmUpc0je1aBS3cmpI2D226ovGsfU2Z020G00.png)
