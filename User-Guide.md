@@ -1,6 +1,5 @@
 ## Table of Context 
 1. [Introduction](#introduction)
-
 2. [User Interface Overview](#User-Interface-Overview)
 
 # Introduction 
