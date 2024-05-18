@@ -36,31 +36,31 @@ Help Center: Visit Help Center for quick answers to questions.
 * Clinic staff can view, update, and manage appointments.
 
 4. Pet and Owner Profiles:
-** Detailed profiles for pets and owners.
+* Detailed profiles for pets and owners.
 
 5. Notifications and Reminders:
-** Automated reminders for appointments.
+* Automated reminders for appointments.
 
 6. Appointment History Tracking:
-** Detailed history for each pet's appointments.
+* Detailed history for each pet's appointments.
 
 7. Reporting Tools:
-** Generate reports for appointments and clinic operations.
+* Generate reports for appointments and clinic operations.
 
 8. Security and Access Control:
-** Secure user authentication and role-based access.
+* Secure user authentication and role-based access.
 
 9. Integration Capabilities:
-** Integration with external tools for coordination.
+* Integration with external tools for coordination.
 
 10. Scalability and Performance:
-** Scalable architecture with optimized performance.
+* Scalable architecture with optimized performance.
 
 11. User-friendly Interface:
-** Intuitive interface for ease of use.
+* Intuitive interface for ease of use.
 
 12. Customization Options:
-** Flexibility to adapt to clinic workflows.
+* Flexibility to adapt to clinic workflows.
 
 13. Mobile Accessibility:
-** Accessible on mobile devices for convenience.
+* Accessible on mobile devices for convenience.
