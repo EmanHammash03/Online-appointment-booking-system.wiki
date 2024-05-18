@@ -25,42 +25,42 @@ Facebook
 Help Center: Visit Help Center for quick answers to questions.
 
 # Features and Functionality
-1. Online Appointment Scheduling:
+### 1. Online Appointment Scheduling:
 * Pet owners can easily schedule appointments online.
 
-2. User Account Management:
+### 2. User Account Management:
 * Pet owners can manage their pets' information.
 * Clinic staff have administrative access.
 
-3. Appointment Management:
+### 3. Appointment Management:
 * Clinic staff can view, update, and manage appointments.
 
-4. Pet and Owner Profiles:
+### 4. Pet and Owner Profiles:
 * Detailed profiles for pets and owners.
 
-5. Notifications and Reminders:
+### 5. Notifications and Reminders:
 * Automated reminders for appointments.
 
-6. Appointment History Tracking:
+### 6. Appointment History Tracking:
 * Detailed history for each pet's appointments.
 
-7. Reporting Tools:
+### 7. Reporting Tools:
 * Generate reports for appointments and clinic operations.
 
-8. Security and Access Control:
+### 8. Security and Access Control:
 * Secure user authentication and role-based access.
 
-9. Integration Capabilities:
+### 9. Integration Capabilities:
 * Integration with external tools for coordination.
 
-10. Scalability and Performance:
+### 10. Scalability and Performance:
 * Scalable architecture with optimized performance.
 
-11. User-friendly Interface:
+### 11. User-friendly Interface:
 * Intuitive interface for ease of use.
 
-12. Customization Options:
+### 12. Customization Options:
 * Flexibility to adapt to clinic workflows.
 
-13. Mobile Accessibility:
+### 13. Mobile Accessibility:
 * Accessible on mobile devices for convenience.
