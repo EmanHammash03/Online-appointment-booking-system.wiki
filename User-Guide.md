@@ -27,6 +27,7 @@ Facebook
 
 Help Center: Visit Help Center for quick answers to questions.
 
+
 # Features and Functionality
 ### 1. Online Appointment Scheduling:
 * Pet owners can easily schedule appointments online.
