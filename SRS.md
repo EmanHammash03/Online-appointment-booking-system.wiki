@@ -19,6 +19,75 @@ The Veterinary Appointment Booking System (VABS) is a web-based application that
 # Use Case
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/usecase.png)
 
+
+
+### Use Case: Search for Available Appointments
+
+| **Field**             | **Description**                                           |
+|-----------------------|-----------------------------------------------------------|
+| **ID**                | 1                                                         |
+| **Brief Description** | The pet owner searches for available appointments.         |
+| **Primary Actors**    | Pet Owner                                                 |
+| **Secondary Actors**  | None                                                      |
+| **Preconditions**     | The pet owner is logged into the system.                  |
+| **Main Flow**         | 1. The use case starts when the pet owner navigates to the appointment booking page.<br>2. The system displays a calendar showing available appointment slots.<br>3. The pet owner selects a date and time slot for the appointment.<br>4. The system confirms the appointment booking. |
+| **Postconditions**    | The appointment is successfully booked for the selected date and time. |
+| **Alternative Flows** | None                                                      |
+
+### Use Case: Book Appointment
+
+| **Field**             | **Description**                                           |
+|-----------------------|-----------------------------------------------------------|
+| **ID**                | 4                                                         |
+| **Brief Description** | The pet owner books an appointment.                       |
+| **Primary Actors**    | Pet Owner                                                 |
+| **Secondary Actors**  | None                                                      |
+| **Preconditions**     | The pet owner is logged into the system.                  |
+| **Main Flow**         | 1. The use case starts when the pet owner selects the "Book Appointment" option.<br>2. The system displays available appointment slots.<br>3. The pet owner selects a date and time for the appointment.<br>4. The system confirms the appointment booking and sends a confirmation to the pet owner. |
+| **Postconditions**    | The appointment is successfully booked for the selected date and time. |
+| **Alternative Flows** | None                                                      |
+
+### Use Case: Manage Appointments
+
+| **Field**             | **Description**                                           |
+|-----------------------|-----------------------------------------------------------|
+| **ID**                | 7                                                         |
+| **Brief Description** | Users manage appointments.                                |
+| **Primary Actors**    | Pet Owner, Clinic Staff                                   |
+| **Secondary Actors**  | None                                                      |
+| **Preconditions**     | The user (pet owner or clinic staff) is logged into the system. |
+| **Main Flow**         | 1. The use case starts when the user navigates to the appointment management section.<br>2. The system displays a list of upcoming appointments.<br>3. The user can view details of each appointment, reschedule, or cancel appointments as needed.<br>4. For clinic staff: they can mark appointments as completed.<br>5. The system updates the appointment status accordingly. |
+| **Postconditions**    | The user successfully manages appointments.              |
+| **Alternative Flows** | None                                                      |
+
+### Use Case: Manage Pet Profile (Pet Owner)
+
+| **Field**             | **Description**                                           |
+|-----------------------|-----------------------------------------------------------|
+| **ID**                | 8                                                         |
+| **Brief Description** | The pet owner manages their pet's profile.                |
+| **Primary Actors**    | Pet Owner, Clinic Staff                                   |
+| **Secondary Actors**  | None                                                      |
+| **Preconditions**     | The pet owner is logged into the system.                  |
+| **Main Flow**         | 1. The use case starts when the pet owner navigates to the "My Pets" section.<br>2. The system displays a list of the pet owner's registered pets.<br>3. The pet owner can view, update, or remove pet details such as name, breed, age, and medical history.<br>4. The system updates the pet's profile accordingly. |
+| **Postconditions**    | The pet owner successfully manages their pet's profile.  |
+| **Alternative Flows** | None                                                      |
+
+### Use Case: Generate Reports (Clinic Staff)
+
+| **Field**             | **Description**                                           |
+|-----------------------|-----------------------------------------------------------|
+| **ID**                | 10                                                        |
+| **Brief Description** | Clinic staff generate reports.                            |
+| **Primary Actors**    | Clinic Staff                                              |
+| **Secondary Actors**  | None                                                      |
+| **Preconditions**     | The clinic staff is logged into the system.               |
+| **Main Flow**         | 1. The use case starts when the clinic staff navigates to the "Reports" section.<br>2. The system provides options for various types of reports such as appointment summaries, revenue reports, and patient statistics.<br>3. The clinic staff selects the desired report type.<br>4. The system generates the report based on selected parameters.<br>5. The clinic staff can view, download, or print the generated report. |
+| **Postconditions**    | The clinic staff successfully generates a report.         |
+| **Alternative Flows** | None                                                      |
+
+
+
 # Context Diagram 
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/c238ad8efc72692240df8cd83afa097b165b0ab6/Screenshot%202024-05-18%20201003.png)
 
