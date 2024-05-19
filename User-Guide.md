@@ -137,3 +137,22 @@ For technical support and inquiries, email: support@vabs.com
 * Facebook: [facebook.com/vabs](https://facebook.com/vabs)
 * Twitter: [twitter.com/vabs](https://twitter.com/vabs)
 * Instagram: [instagram.com/vabs](https://instagram.com/vabs)
+
+# Data Input and Output
+## Input:
+1. Appointment Details: Pet owners input appointment date, time, pet information, and reason for visit.
+
+2. Pet and Owner Profiles: Information such as pet's name, breed, owner's contact details, etc., is inputted or updated by pet owners and clinic staff.
+
+3. Appointment Management: Clinic staff input appointment details, update status, and assign resources.
+
+4. Report Parameters: Clinic staff input parameters for generating reports.
+
+## Output:
+1. Appointment Confirmation: Confirmation messages or emails are sent to pet owners upon successful booking.
+
+2. Pet and Owner Profiles: Profiles containing pet and owner information are displayed during appointment scheduling and management.
+
+3. Appointment Reminders: Automated reminders are sent to pet owners before appointments.
+
+4. Appointment History: Past appointment details can be viewed by pet owners and clinic staff.
