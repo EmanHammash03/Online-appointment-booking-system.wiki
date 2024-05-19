@@ -7,6 +7,7 @@
 6. [Tips and Best Practices](#Tips-and-Best-Practices)
 7. [Support and Contact Information](#Support-and-Contact-Information)
 8. [Data Input and Output](#Data-Input-and-Output)
+9. [Glossary](#Glossary)
 
 # Introduction 
 The Veterinary Appointment Booking System (VABS) is a web-based application that facilitates online scheduling for pet owners and efficient appointment management for veterinary clinic staff. With user-friendly features for scheduling, pet and owner profile management, and appointment tracking, VABS aims to streamline operations and enhance the experience for both pet owners and clinic staff.
@@ -157,3 +158,14 @@ For technical support and inquiries, email: support@vabs.com
 3. Appointment Reminders: Automated reminders are sent to pet owners before appointments.
 
 4. Appointment History: Past appointment details can be viewed by pet owners and clinic staff.
+
+# Glossary
+1. Online Booking: Pet owners can easily book appointments online.
+
+2. Efficient Management: Clinic staff can manage appointments efficiently.
+
+3. Appointment Tracking: Both pet owners and staff can track appointments.
+
+4. Pet Profile Management: Staff can manage pet profiles easily.
+
+5. Reports & Analytics: Staff can generate detailed reports for analysis.
