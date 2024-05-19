@@ -70,15 +70,26 @@ Help Center: Visit Help Center for quick answers to questions.
 * Accessible on mobile devices for convenience.
 
 # Troubleshooting and FAQs
-### Troubleshooting
-1. Cannot Access the Application:
+## Troubleshooting
+### 1. Cannot Access the Application:
 * Solution: Check internet connection, clear browser cache, try a different browser. Contact support if needed.
-Unable to Log In:
 
-Solution: Verify username/password, use "Forgot Password" to reset. Contact support if still unable to log in.
-Appointment Not Saving:
+### 2. Unable to Log In:
+* Solution: Verify username/password, use "Forgot Password" to reset. Contact support if still unable to log in.
 
-Solution: Ensure all fields are filled, check internet connection, refresh page, or clear browser cache.
-Not Receiving Notification Emails:
+### 3. Appointment Not Saving:
+* Solution: Ensure all fields are filled, check internet connection, refresh page, or clear browser cache.
+### 4. Not Receiving Notification Emails:
+* Solution: Check spam/junk folder, verify email address in profile, add application's email to contacts.
 
-Solution: Check spam/junk folder, verify email address in profile, add application's email to contacts.
+## FAQs
+### 1. How do I book an appointment?
+* Answer: Log in, go to "Book Appointment," select a time slot, and fill in the details.
+
+### 2. Can I reschedule or cancel an appointment?
+* Answer: Yes, go to "My Appointments" and select reschedule or cancel.
+### 3. How do I reset my password?
+* Answer: Click "Forgot Password" on the login page, enter your email, and follow the instructions.
+### 4. Why am I not receiving reminders?
+* Answer: Check your email and phone settings, and your spam folder. Contact support if needed.
+
