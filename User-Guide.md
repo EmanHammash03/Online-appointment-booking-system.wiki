@@ -107,3 +107,32 @@ Help Center: Visit Help Center for quick answers to questions.
 ### User Feedback:
 * Regularly gather and incorporate feedback from users to continuously improve the application based on their needs.
 
+#
+## Support Resources
+### 1. Help Center:
+* Access guides, tutorials, and troubleshooting tips in our comprehensive Help Center.
+
+### 2. FAQs:
+* Visit the FAQ section for quick answers to common questions.
+
+### 3. User Manuals:
+* Download detailed user manuals and documentation for step-by-step instructions.
+
+## Contact Information
+### 1. Email Support:
+For technical support and inquiries, email: support@vabs.com
+
+### 2. Phone Support:
+* Call our support team at: 1-800-555-VABS (8227)
+* Available Monday to Friday, 9 AM to 5 PM (local time).
+
+### 3. Live Chat:
+* Use the live chat feature on the VABS website for immediate assistance during business hours.
+
+### 4. Feedback:
+* Submit feedback or report issues directly through the application under the "Help" section.
+
+## Social Media
+* Facebook: [facebook.com/vabs](https://facebook.com/vabs)
+* Twitter: [twitter.com/vabs](https://twitter.com/vabs)
+* Instagram: [instagram.com/vabs](https://instagram.com/vabs)
