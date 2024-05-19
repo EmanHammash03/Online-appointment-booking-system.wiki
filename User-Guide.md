@@ -1,13 +1,12 @@
 ## Table of Context 
 1. [Introduction](#introduction)
 2. [User Interface Overview](#User-Interface-Overview)
-3. [Support and Contact Information](#Support-and-Contact-Information)
-4. [Features and Functionality](#Features-and-Functionality)
+3. [Features and Functionality](#Features-and-Functionality)
+4. [Data Input and Output](#Data-Input-and-Output)
 5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
 6. [Tips and Best Practices](#Tips-and-Best-Practices)
 7. [Support and Contact Information](#Support-and-Contact-Information)
-8. [Data Input and Output](#Data-Input-and-Output)
-9. [Glossary](#Glossary)
+8. [Glossary](#Glossary)
 
 # Introduction 
 The Veterinary Appointment Booking System (VABS) is a web-based application that facilitates online scheduling for pet owners and efficient appointment management for veterinary clinic staff. With user-friendly features for scheduling, pet and owner profile management, and appointment tracking, VABS aims to streamline operations and enhance the experience for both pet owners and clinic staff.
@@ -17,19 +16,6 @@ The Veterinary Appointment Booking System (VABS) is a web-based application that
 ### Description of the main interface elements
 ![](https://github.com/EmanHammash03/Online-appointment-booking-system/blob/main/Screenshot%202024-05-18%20222229.png)
 ### Explanation of menus, buttons, icons, and other interactive components
-
-# Support and Contact Information:
-### Contact details and Online resources.
-Email Address: [VetClinc@gmail.com](mailto:VetClinc@gmail.com)
-
-Phone Number: +9627777777
-
-Social Media:
-Facebook
-, Twitter
-, Instagram
-
-Help Center: Visit Help Center for quick answers to questions.
 
 
 # Features and Functionality
@@ -158,6 +144,20 @@ For technical support and inquiries, email: support@vabs.com
 3. Appointment Reminders: Automated reminders are sent to pet owners before appointments.
 
 4. Appointment History: Past appointment details can be viewed by pet owners and clinic staff.
+
+# Support and Contact Information:
+### Contact details and Online resources.
+Email Address: [VetClinc@gmail.com](mailto:VetClinc@gmail.com)
+
+Phone Number: +9627777777
+
+Social Media:
+Facebook
+, Twitter
+, Instagram
+
+Help Center: Visit Help Center for quick answers to questions.
+
 
 # Glossary
 1. Online Booking: Pet owners can easily book appointments online.
