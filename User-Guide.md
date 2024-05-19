@@ -1,9 +1,9 @@
 ## Table of Context 
 1. [Introduction](#introduction)
 2. [User Interface Overview](#User-Interface-Overview)
-3. [Support and Contact Information](Support-and-Contact-Information)
-4. [Features and Functionality](Features-and-Functionality)
-
+3. [Support and Contact Information](#Support-and-Contact-Information)
+4. [Features and Functionality](#Features-and-Functionality)
+5. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
 
 # Introduction 
 The Veterinary Appointment Booking System (VABS) is a web-based application that facilitates online scheduling for pet owners and efficient appointment management for veterinary clinic staff. With user-friendly features for scheduling, pet and owner profile management, and appointment tracking, VABS aims to streamline operations and enhance the experience for both pet owners and clinic staff.
@@ -68,3 +68,17 @@ Help Center: Visit Help Center for quick answers to questions.
 
 ### 13. Mobile Accessibility:
 * Accessible on mobile devices for convenience.
+
+# Troubleshooting and FAQs
+### Troubleshooting
+1. Cannot Access the Application:
+* Solution: Check internet connection, clear browser cache, try a different browser. Contact support if needed.
+Unable to Log In:
+
+Solution: Verify username/password, use "Forgot Password" to reset. Contact support if still unable to log in.
+Appointment Not Saving:
+
+Solution: Ensure all fields are filled, check internet connection, refresh page, or clear browser cache.
+Not Receiving Notification Emails:
+
+Solution: Check spam/junk folder, verify email address in profile, add application's email to contacts.
