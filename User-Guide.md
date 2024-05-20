@@ -148,20 +148,6 @@ For technical support and inquiries, email: support@vabs.com
 * Instagram: [instagram.com/vabs](https://instagram.com/vabs)
 
 
-# Support and Contact Information:
-### Contact details and Online resources.
-Email Address: [VetClinc@gmail.com](mailto:VetClinc@gmail.com)
-
-Phone Number: +9627777777
-
-Social Media:
-Facebook
-, Twitter
-, Instagram
-
-Help Center: Visit Help Center for quick answers to questions.
-
-
 # Glossary
 1. Online Booking: Pet owners can easily book appointments online.
 
